@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Geflügelfinder · Deindl GmbH & Co. KG</title>
+	<meta name="description" content="Welche Hühnerrasse passt zu Ihnen? Stellen Sie Legeleistung, Gewicht und Futterbedarf per Schieberegler ein und erhalten Sie eine Empfehlung aus unserem Sortiment.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Oswald:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="notice-bar">
+	Unsere Junghennen sind gegen RT-IB-ND-EDS schutzgeimpft: <a href="downloads/information_impfung.pdf" target="_blank">Informationen zur 4-fach-Impfung (PDF)</a>
+</div>
+
+<header class="site-header">
+	<div class="wrap header-inner">
+		<a class="brand" href="index.html">
+			<span class="brand-mark" aria-hidden="true">
+				<img src="assets/img/wappen.png" alt="Firmenwappen: Hahn über Harnisch">
+			</span>
+			<span>
+				<span class="brand-name">Deindl</span><br>
+				<span class="brand-sub">Familie Johanngieseker · Geflügel seit 1912</span>
+			</span>
+		</a>
+		<button class="nav-toggle" aria-expanded="false" aria-label="Menü öffnen">
+			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+		</button>
+		<nav class="main-nav" aria-label="Hauptnavigation">
+			<ul>
+				<li><a href="index.html">Start</a></li>
+				<li><a href="gefluegel.html">Unser Geflügel</a></li>
+				<li><a href="gefluegelfinder.html" aria-current="page">Geflügelfinder</a></li>
+				<li><a href="zubehoer.html">Zubehör</a></li>
+				<li><a href="ueber-uns.html">Über uns</a></li>
+				<li><a href="service.html">Service</a></li>
+				<li><a href="kontakt.html">Kontakt</a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+<main>
+	<div class="page-head">
+		<div class="wrap" style="text-align:center">
+			<span class="eyebrow">Beratung per Schieberegler</span>
+			<h1>Der Geflügelfinder</h1>
+			<p class="lead" style="margin:0.8rem auto 0">Was ist Ihnen wichtig: viele Eier, ein kräftiges Tier oder sparsamer Futterverbrauch? Stellen Sie die Regler ein, wir zeigen Ihnen die passenden Rassen aus unserem Sortiment. Hennen und Hähne sind erhältlich.</p>
+		</div>
+	</div>
+
+	<section class="section">
+		<div class="wrap">
+
+			<div class="finder-panel reveal">
+
+				<div class="finder-field">
+					<div class="finder-label">
+						<b>Legeleistung</b>
+						<span class="finder-value" id="val-eggs">280 Eier / Jahr</span>
+					</div>
+					<input class="finder-slider" type="range" id="sl-eggs" min="150" max="320" step="5" value="280" aria-label="Gewünschte Legeleistung in Eiern pro Jahr">
+					<div class="finder-scale"><span>gemütlich (150)</span><span>Spitzenleger (320)</span></div>
+				</div>
+
+				<div class="finder-field">
+					<div class="finder-label">
+						<b>Gewicht</b>
+						<span class="finder-value" id="val-weight">2,2 kg Endgewicht</span>
+					</div>
+					<input class="finder-slider" type="range" id="sl-weight" min="0.9" max="2.8" step="0.1" value="2.2" aria-label="Gewünschtes Endgewicht in Kilogramm">
+					<div class="finder-scale"><span>leicht &amp; flink (0,9 kg)</span><span>schwer &amp; kräftig (2,8 kg)</span></div>
+				</div>
+
+				<div class="finder-field">
+					<div class="finder-label">
+						<b>Futterbedarf</b>
+						<span class="finder-value" id="val-feed">120 g / Tag</span>
+					</div>
+					<input class="finder-slider" type="range" id="sl-feed" min="60" max="130" step="1" value="120" aria-label="Akzeptierter Futterverbrauch in Gramm pro Tag">
+					<div class="finder-scale"><span>sparsam (60 g)</span><span>guter Esser (130 g)</span></div>
+				</div>
+
+			</div>
+
+			<div class="finder-results reveal">
+				<p class="finder-results-head">Unsere Empfehlung für Sie</p>
+				<div class="finder-grid" id="finder-results"></div>
+				<p class="finder-hint">Die Empfehlung basiert auf Daten aus unseren eigenen Aufzuchten. Und weil die Preise je nach Stückzahl stark variieren, lohnt sich ein individuelles Angebot: Lassen Sie sich gern <a href="kontakt.html">persönlich beraten</a>.</p>
+			</div>
+
+		</div>
+	</section>
+</main>
+
+<footer class="site-footer">
+	<div class="wrap">
+		<div class="footer-grid">
+			<div>
+				<img class="footer-wappen" src="assets/img/wappen.png" alt="">
+				<h4>Deindl GmbH &amp; Co. KG</h4>
+				<ul>
+					<li>Geflügelzucht und -vertrieb</li>
+					<li>Langer Schemm 139 · 33397 Rietberg</li>
+					<li>Telefon: <a href="tel:+4952449733313">+49 5244 97333-13</a></li>
+					<li>E-Mail: <a href="mailto:info@gieseker.de">info@gieseker.de</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Seiten</h4>
+				<ul>
+					<li><a href="gefluegel.html">Unser Geflügel</a></li>
+					<li><a href="gefluegelfinder.html">Geflügelfinder</a></li>
+					<li><a href="zubehoer.html">Zubehör</a></li>
+					<li><a href="ueber-uns.html">Über uns</a></li>
+					<li><a href="service.html">Service &amp; Downloads</a></li>
+					<li><a href="kontakt.html">Kontakt &amp; Anfahrt</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Rechtliches</h4>
+				<ul>
+					<li><a href="impressum.html">Impressum</a></li>
+					<li><a href="datenschutz.html">Datenschutz</a></li>
+					<li><a href="disclaimer.html">Disclaimer</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<span>© 1998–<script>document.write(new Date().getFullYear())</script> Deindl GmbH &amp; Co. KG. Alle Rechte vorbehalten.</span>
+			<span>Geflügeltradition seit 1912</span>
+		</div>
+	</div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/finder.js"></script>
+</body>
+</html>
